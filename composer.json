@@ -1,35 +1,36 @@
 {
-    "name": "sunnysideup/ecommerce_assign_orders",
-    "type": "silverstripe-vendormodule",
-    "description": "Assign Silverstripe E-commerce orders to a specific shop administrator",
-    "keywords": [
-        "Silverstripe-CMS",
-        "CMS",
-        "Silverstripe",
-        "e-commerce",
-        "assign",
-        "administer",
-        "process",
-        "management",
-        "order steps",
-        "order step"
-    ],
-    "license": "BSD-3-Clause",
-    "authors": [
-        {
-            "name": "Nicolaas Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ],
-    "require": {
-        "sunnysideup/ecommerce": "^33.0",
-        "silverstripe/recipe-cms": "^6.0"
-    },
-    "extra": [],
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\EcommerceAssignOrders\\": "src/"
-        }
+  "name": "sunnysideup/ecommerce_assign_orders",
+  "type": "silverstripe-vendormodule",
+  "description": "Assign Silverstripe E-commerce orders to a specific shop administrator",
+  "keywords": [
+    "Silverstripe-CMS",
+    "CMS",
+    "Silverstripe",
+    "e-commerce",
+    "assign",
+    "administer",
+    "process",
+    "management",
+    "order steps",
+    "order step"
+  ],
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Nicolaas Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
     }
+  ],
+  "require": {
+    "sunnysideup/ecommerce": "^33.0",
+    "silverstripe/recipe-cms": "^6.0",
+    "silverstripe/framework": "^6.3.10"
+  },
+  "extra": {},
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\EcommerceAssignOrders\\": "src/"
+    }
+  }
 }
