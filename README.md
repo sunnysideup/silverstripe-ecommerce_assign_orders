@@ -8,13 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/ecommerce_assign_orders/d/monthly)](https://packagist.org/packages/sunnysideup/ecommerce_assign_orders)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/ecommerce_assign_orders/classes.xhtml)
+![helpfulrobot](https://helpfulrobot.io/sunnysideup/ecommerce_assign_orders/badge)
 
 
 ## Requirements
